@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjay Gohil | Magento Expert</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{background:#000;color:#fff;}
+
+/* Background */
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  z-index:-1;
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero img{
+  width:350px;
+  height:350px;
+  border-radius:50%;
+  border:4px solid #22c55e;
+  margin-bottom:25px;
+  box-shadow:0 0 25px rgba(34,197,94,0.5);
+  transition:0.4s;
+}
+
+.hero img:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 40px rgba(34,197,94,0.8);
+}
+
+.hero h1{font-size:42px;}
+.hero p{margin:10px 0;opacity:0.85;}
+
+.highlight{
+  color:#22c55e;
+  font-weight:600;
+}
+
+.btn{
+  background:#22c55e;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  color:white;
+  margin:10px;
+  display:inline-block;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#16a34a;
+}
+
+/* Section */
+section{
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:30px;
+}
+
+/* Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  background:#22c55e;
+  color:#000;
+}
+
+/* Contact */
+.contact a{
+  display:block;
+  margin:10px 0;
+  color:#22c55e;
+}
+
+.contact-box {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(34,197,94,0.15);
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #22c55e;
+  font-size: 18px;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.contact-item i {
+  font-size: 22px;
+}
+
+.contact-item:hover {
+  background: #22c55e;
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(34,197,94,0.6);
+}
+
+.about-section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about-intro {
+  text-align: center;
+  line-height: 1.8;
+}
+
+.about-highlights {
+  margin-top: 15px;
+  color: #22c55e;
+  font-weight: 500;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.about-box {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.about-box:hover {
+  background: #22c55e;
+  color: #000;
+  transform: translateY(-5px);
+}
+.about-box:hover h3 {
+  color: #000; /* 🔥 FIX: heading visible */
+}
+
+.about-box h3 {
+  margin-bottom: 10px;
+  color: #22c55e;
+}
+
+.about-box ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.about-cta {
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:20px;
+  opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <img src="your-photo.jpg" alt="Sanjay">
+  <h1>Sanjay Gohil</h1>
+  <p>I'm a <span id="typing"></span></p>
+
+  <p class="highlight">
+    Helping eCommerce businesses scale with high-performance Magento solutions 🚀
+  </p>
+
+  <p>12+ Years Experience | 250+ Projects Delivered</p>
+
+  <div>
+    <a href="#contact" class="btn">Hire Me</a>
+    <a href="Sanjay_Gohil_CV.pdf" class="btn" download>Download CV</a>
+  </div>
+</div>
+
+<section class="about-section">
+  <h2>About Me</h2>
+
+  <div class="about-container">
+
+    <!-- Intro -->
+    <div class="about-intro">
+      <p>
+        I’m a <b>Certified Adobe Commerce (Magento 2) Developer</b> with 
+        <b>12+ years of experience</b> helping businesses build scalable, secure, 
+        and high-performing eCommerce stores.
+      </p>
+
+      <p>
+        I’ve successfully delivered <b>250+ Magento projects</b> for global clients —
+        focusing on performance, seamless integrations, and long-term growth.
+      </p>
+
+      <div class="about-highlights">
+        ✔ Adobe Certified  
+        ✔ 250+ Projects  
+        ✔ 190+ Extensions  
+        ✔ Top Rated Freelancer
+      </div>
+    </div>
+
+    <!-- Expertise -->
+    <div class="about-box">
+      <h3>Core Expertise</h3>
+      <p>
+        Custom module development, API integrations, performance optimization 
+        (90+ GTmetrix), Magento 1 to Magento 2 migration, and scalable multi-store architecture.
+      </p>
+    </div>
+
+    <!-- Why Me -->
+    <div class="about-box">
+      <h3>Why Clients Choose Me</h3>
+      <ul>
+        <li>✔ Clean, scalable & maintainable code</li>
+        <li>✔ Strong focus on speed & Core Web Vitals</li>
+        <li>✔ Reliable communication (24-hour response)</li>
+        <li>✔ On-time delivery with zero compromise</li>
+        <li>✔ Long-term support & partnership mindset</li>
+      </ul>
+    </div>
+
+    <!-- Achievements -->
+    <div class="about-box">
+      <h3>Key Achievements</h3>
+      <ul>
+        <li>🏆 Top Rated Freelancer (100% Job Success)</li>
+        <li>🏆 190+ Magento Extensions Developed</li>
+        <li>🏆 250+ eCommerce Stores Delivered</li>
+        <li>🏆 Magento Marketplace Extension Seller</li>
+        <li>🏆 Active Magento Community Contributor</li>
+      </ul>
+    </div>
+
+    <!-- CTA -->
+    <div class="about-cta">
+      <p>
+        I help businesses scale their eCommerce platforms with reliable and 
+        high-performance Magento solutions.
+      </p>
+      <b>Let’s build something great together 🚀</b>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<!-- SKILLS -->
+<section>
+  <h2>Magento Expertise</h2>
+  <div class="grid">
+
+    <!-- Core Development -->
+    <div class="card">Magento 2 Custom Module Development</div>
+    <div class="card">Magento 2 Extension Development (Marketplace Ready)</div>
+    <div class="card">Magento Theme Development & Deployment</div>
+    <div class="card">Magento Checkout Customization</div>
+
+    <!-- Performance -->
+    <div class="card">Magento 2 Performance Optimization (Core Web Vitals)</div>
+    <div class="card">Full Page Cache (Varnish) Optimization</div>
+    <div class="card">Database Optimization & Query Tuning</div>
+    <div class="card">Lighthouse & GTMetrix Optimization</div>
+
+    <!-- API & Integrations -->
+    <div class="card">REST & GraphQL API Development</div>
+    <div class="card">Third-Party Integration (ERP, CRM, PIM)</div>
+    <div class="card">Payment Gateway Integration (Stripe, PayPal, Razorpay)</div>
+    <div class="card">Shipping Integration (UPS, FedEx, DHL)</div>
+
+    <!-- Advanced Magento -->
+    <div class="card">Magento 2 Upgrade & Migration (M1 to M2)</div>
+    <div class="card">Multi-Store & Multi-Website Architecture</div>
+    <div class="card">Magento B2B & Custom Pricing Logic</div>
+    <div class="card">Custom Admin Panel Development</div>
+
+    <!-- DevOps & Cloud -->
+    <div class="card">Magento Cloud (Adobe Commerce Cloud)</div>
+    <div class="card">AWS / Cloudways / DigitalOcean Deployment</div>
+    
+    <!-- Security -->
+    <div class="card">Magento Security Patches & Hardening</div>
+    <div class="card">Secure Payment & Data Handling</div>
+
+    <!-- Business & Growth -->
+    <div class="card">Conversion Rate Optimization (CRO)</div>
+    <div class="card">SEO Optimization for Magento</div>
+    <div class="card">Google Analytics & Enhanced eCommerce Tracking</div>
+    <div class="card">Cart & Checkout Funnel Optimization</div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<!-- SERVICES -->
+<section>
+  <h2>Services</h2>
+  <div class="grid">
+
+    <div class="card">🚀 Complete Magento Store Development</div>
+    <div class="card">⚡ Speed Optimization (90+ PageSpeed Score)</div>
+    <div class="card">🔧 Bug Fixing & Ongoing Support</div>
+    <div class="card">🔄 Magento Migration (M1 to M2)</div>
+
+    <div class="card">🔌 Third-Party Integration (ERP, CRM, Payment)</div>
+    <div class="card">🛒 Checkout & Conversion Optimization</div>
+    <div class="card">📈 SEO & Performance Improvement</div>
+
+    <div class="card">☁️ Cloud Setup & Deployment</div>
+    <div class="card">🛡️ Security Fixes & Site Hardening</div>
+    <div class="card">📊 Analytics & Tracking Setup</div>
+
+    <!-- NEW -->
+    <div class="card">🧩 Custom Module & Extension Development</div>
+    <div class="card">🔄 Magento Upgrade & Version Updates</div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <div class="contact-box">
+
+    <a href="mailto:er.sanjaygohil@gmail.com" class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <span>sanjayonupwork@gmail.com</span>
+    </a>
+
+    <a href="https://commercemarketplace.adobe.com/sanjay-module-custom-currency-updater.html" target="_blank" class="contact-item">
+      <i class="fab fa-magento"></i>
+      <span>Magento Marketplace</span>
+    </a>
+
+    <a href="https://www.upwork.com/freelancers/~0156dc2ce796d87e52" target="_blank" class="contact-item">
+      <i class="fab fa-upwork"></i>
+      <span>Upwork</span>
+    </a>
+
+    <a href="https://www.linkedin.com/in/plaxesanjay/" target="_blank" class="contact-item">
+      <i class="fab fa-linkedin"></i>
+      <span>LinkedIn</span>
+    </a>
+
+    <a href="https://github.com/masterofmagento" target="_blank" class="contact-item">
+      <i class="fab fa-github"></i>
+      <span>GitHub</span>
+    </a>  
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Sanjay Gohil | Magento 2 Certified Developer | 12+ Years | Performance & Cloud Expert 🚀
+</footer>
+
+<script>
+// Typing Animation
+new Typed("#typing", {
+  strings: [
+    "Magento 2 Certified Developer",
+    "High-Performance eCommerce Specialist",
+    "Magento Speed Optimization Expert",
+    "Custom Extension & API Integration Expert",
+    "Adobe Commerce Cloud Specialist",
+    "Scalable Magento Architect (12+ Years Experience)"
+  ],
+  typeSpeed: 50,
+  backSpeed: 30,
+  loop: true
+});
+
+// Particles
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 50 },
+    size: { value: 3 },
+    move: { speed: 1 },
+    line_linked: { enable: true }
+  }
+});
+</script>
+
+</body>
+</html>
